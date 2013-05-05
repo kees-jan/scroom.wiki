@@ -1,5 +1,3 @@
-[ReleaseChecklist](ReleaseChecklist)
-
 # Welcome to the Scroom wiki
 
 Scroom is a generic viewer for viewing 2D data. Plugins can be added easily to support new file formats. Currently, there only is a plugin available for viewing large TIFF files (tested up to 60 gigapixel, 1bpp), so it is also fair to say that Scroom is a viewer for large TIFF files.
@@ -13,7 +11,7 @@ Scroom is still pretty much in development.
 
 * [Scroom @ github](http://github.com/kees-jan/scroom)
 * [Scroom @ LaunchPad](https://answers.launchpad.net/scroom)
-* ReleaseChecklist
+* [[ReleaseChecklist]]
 
 * [Debian version numbering](http://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version)
 
