@@ -1,5 +1,30 @@
-Hi!
+= Welcome to the Scroom wiki =
 
-We're not currently using the wiki at github. Please go "here":http://fuzzy.homedns.org/trac/scroom instead.
+Scroom is a generic viewer for viewing 2D data. Plugins can be added easily to support new file formats. Currently, there only is a plugin available for viewing large TIFF files (tested up to 60 gigapixel, 1bpp), so it is also fair to say that Scroom is a viewer for large TIFF files.
 
-We're also not using the issue tracker at github. Please go "here":http://fuzzy.homedns.org/trac/scroom/report/1 instead
+Scroom is still pretty much in development. 
+ * Code is being hosted at [http://github.com/kees-jan/scroom github]. 
+ * To report issues, please click "new ticket" from the menu bar (available after registering).
+ * Mailing lists are in the works. For now, you can go to [https://answers.launchpad.net/scroom LaunchPad] for questions and answers
+
+== Links ==
+
+ * [http://github.com/kees-jan/scroom Scroom @ github]
+ * [https://answers.launchpad.net/scroom Scroom @ LaunchPad]
+ * ReleaseChecklist
+
+ * [http://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version Debian version numbering]
+
+=== Development ===
+
+ * StaticInitializationOrderFiasco
+ * DoubleCheckedLockingIsBroken
+ * MyFavoriteConfigurations
+
+ * [http://dtbo.wordpress.com My Blog]
+
+=== Debian packaging ===
+
+ * [http://www.debian.org/doc/FAQ/ch-pkg_basics.en.html Basics of the Debian package management system]
+ * [http://www.debian.org/doc/manuals/maint-guide/index.en.html The New Maintainers Guide]
+ * [http://wiki.debian.org/HowToPackageForDebian How to package for debian]
