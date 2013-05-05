@@ -17,9 +17,9 @@ Scroom is still pretty much in development.
 
 ### Development
 
-* StaticInitializationOrderFiasco
-* DoubleCheckedLockingIsBroken
-* MyFavoriteConfigurations
+* [[StaticInitializationOrderFiasco]]
+* [[DoubleCheckedLockingIsBroken]]
+* [[MyFavoriteConfigurations]]
 
 * [My Blog](http://dtbo.wordpress.com)
 
