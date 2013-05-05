@@ -1,1 +1,30 @@
-blah
+# Release Checklist
+
+When doing a release, please remember to
+* Tag the release with a [[NewVersionnumber]]
+* Push the tag to [github](https://github.com/kees-jan/scroom)
+* Create a tarball
+* Create a new bugfix milestone
+* Mark the current milestone complete, migrating any remaining tickets to the new milestone
+* Add the new version number to the Trac ticket system
+
+# Debian packaging
+* Switch to the `debian-packaging` branch for my packaging scripts
+* Review the `debian/changelog` file
+* Execute `./package <name of tar.gz>`
+* Wait for the build to complete
+  * Check that _all_ builds have succeeded
+* Upload to the [scroom ppa](https://launchpad.net/~kees-jan.dijkzeul/+archive/scroom)
+  * precise quantal raring & saucy `.changes` file (don't forget to sign it)
+  * They are located in `build/precise`, `build/quantal`, `build/raring` and `build/saucy` respectively
+* Upload to the Mutracx repo
+  * amd64 `.changes` file (includes source code) (don't forget to sign it) (find it in `build/pbuilder/mutracx-amd64/result`)
+  * i386 `.changes` file (don't forget to sign it) (find it in `build/pbuilder/mutracx-i386/result`)
+
+# Adding a new Ubuntu version to the build system 
+
+ * Don't forget to add the new version to `~/.pbuilderrc`
+ * `sudo ARCH=amd64 DIST=<new one> pbuilder --create`
+ * `sudo ARCH=i386 DIST=<new one> pbuilder --create`
+ * Add the new distribution to `package-helper.in`
+ * Add the new distribution to the checklist, above.
