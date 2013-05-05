@@ -5,7 +5,7 @@ Scroom is a generic viewer for viewing 2D data. Plugins can be added easily to s
 Scroom is still pretty much in development. 
 * Code is being hosted at [GitHub](http://github.com/kees-jan/scroom)
 * Please [report issues](https://github.com/kees-jan/scroom/issues?state=open)
-* Mailing lists are in the works. For now, you can go to [LaunchPad](https://answers.launchpad.net/scroom LaunchPad) for questions and answers
+* Mailing lists are in the works. For now, you can go to [LaunchPad](https://answers.launchpad.net/scroom) for questions and answers
 
 ## Links 
 
