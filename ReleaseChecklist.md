@@ -28,3 +28,24 @@ When doing a release, please remember to
  * `sudo ARCH=i386 DIST=<new one> pbuilder --create`
  * Add the new distribution to `package-helper.in`
  * Add the new distribution to the checklist, above.
+
+## Adding the key of the scroom ppa to apt
+
+As root:
+```
+apt-key add - <<EOF
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Version: GnuPG v1.4.11 (GNU/Linux)
+
+mI0ETOGkGgEEALogHqAzTa0fasgbdloFoqtcLRjFoLuoMVW1JaR2YU7H0Vmiyolc
+3IM/cZvoGEZxKvOBINHtQoaiHUkmUmguQt7c3KqmtcXBkte5bPGcrfEh1aDRw5tJ
+031RXpwD+tX/bMXCEoaqVr+yMrwmljPAKFGXfUetPUQdOZk8cetb5F3fABEBAAG0
+I0xhdW5jaHBhZCBQUEEgZm9yIEtlZXMtSmFuIERpamt6ZXVsiLgEEwECACIFAkzh
+pBoCGwMGCwkIBwMCBhUIAgkKCwQWAgMBAh4BAheAAAoJEPhvutpQMBs7xLwD+wdl
+4HdXBIvkrpLDrtSgyPWfPD6VBDPWvS+4zGwTkX3HnzxjiGCwGIRFGS1Rv5cqxKsc
+qDFYIA7TJ2VsnnHVFlAni3A7wDpZUbuCwm/hxFMXlKELpLhVI1sjQ0fI83EoFIzV
+XuEtzIBu1rZtUYKyc8Ukfqs0DDqfPM/VrHiWxfTF
+=4+Hw
+-----END PGP PUBLIC KEY BLOCK-----
+EOF
+```
