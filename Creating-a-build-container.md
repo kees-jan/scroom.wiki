@@ -1,4 +1,4 @@
-*   Create the container
+* Create the container
 
         DIST=raring
         HOST=$DIST
@@ -11,16 +11,16 @@
         sudo lxc-create -n $HOST -f $HOST/config
         sudo lxc-start -n $HOST
 
-You will now be shown a login screen. Log in as $ME
+* You will now be shown a login screen. Log in as $ME
 
-  sudo apt-get update
-  sudo apt-get install openssh-server gnome-terminal software-properties-common emacs autoconf automake libtool libboost-test-dev language-pack-nl git xauth language-pack-en default-jre
-  sudo add-apt-repository ppa:kees-jan.dijkzeul/scroom
-  sudo emacs /etc/apt/sources.list.d/kees-jan_dijkzeul-scroom-raring.list # add src packages
-  sudo apt-get update
-  sudo apt-get build-dep scroom
+        sudo apt-get update
+        sudo apt-get install openssh-server gnome-terminal software-properties-common emacs autoconf automake libtool libboost-test-dev language-pack-nl git xauth language-pack-en default-jre
+        sudo add-apt-repository ppa:kees-jan.dijkzeul/scroom
+        sudo emacs /etc/apt/sources.list.d/kees-jan_dijkzeul-scroom-raring.list # add src packages
+        sudo apt-get update
+        sudo apt-get build-dep scroom
 
-That should pretty much be it. You could now try a build
+* That should pretty much be it. You could now try a build
 
   cd /tmp
   git clone https://github.com/kees-jan/scroom.git
@@ -43,4 +43,3 @@ As a last step, I'd like to attach the new container to my Jenkins instance
 - Start container automatically
 - Add host to Jenkins
 - Add host to scroom build
-
