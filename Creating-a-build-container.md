@@ -22,24 +22,23 @@
 
 * That should pretty much be it. You could now try a build
 
-  cd /tmp
-  git clone https://github.com/kees-jan/scroom.git
-  cd scroom
-  autoreconf -i
-  ./configure
-  make -k -j check
-  cd ..
-  rm -rf scroom
+        cd /tmp
+        git clone https://github.com/kees-jan/scroom.git
+        cd scroom
+        autoreconf -i
+        ./configure
+        make -j check
+        cd ..
+        rm -rf scroom
 
 As a last step, I'd like to attach the new container to my Jenkins instance
 
-- Create user Jenkins
-  sudo adduser jenkins
-  sudo passwd -l jenkins
-- Exchange SSH keys
-  sudo install -d -o jenkins -g jenkins -m 0700 ~jenkins/.ssh 
-  echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDigTr28HmUeN/M8ARzXbmxbBIsfucZ6LL00ucLD1M3Tcwq0bQ6FG58r02cwElqLw/3EvfkucOPxxJJygM1qAszPgl6+B99CxeHy3AOZzFXPP6h2VqaOe1yY2gXwZrbLcDFAJfR+RaEHtUFW9wsdU3JxbzL3r5amaxQpCV0vK0KR52XLALdQHJ1nmiNmFk1/OiAGdhyh/TWqZz8ZUcxgV2OdlPbkWo4EvIs3WdfTVs6PoW3ioidoRbA413994tGmUoeM/V3NVrQzu8eVNYeWnWsx/49fmTlav3ximALHpunpnjfV57GHpinINJD+F4fyASv4TktslzJ7rnwQ4+lNx0L jenkins@buddy" > /tmp/jenkins-public-key
-  sudo install -o jenkins -g jenkins -m 0700 /tmp/jenkins-public-key ~jenkins/.ssh/authorized_keys
+        sudo adduser jenkins
+        sudo passwd -l jenkins
+        sudo install -d -o jenkins -g jenkins -m 0700 ~jenkins/.ssh 
+        echo "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDigTr28HmUeN/M8ARzXbmxbBIsfucZ6LL00ucLD1M3Tcwq0bQ6FG58r02cwElqLw/3EvfkucOPxxJJygM1qAszPgl6+B99CxeHy3AOZzFXPP6h2VqaOe1yY2gXwZrbLcDFAJfR+RaEHtUFW9wsdU3JxbzL3r5amaxQpCV0vK0KR52XLALdQHJ1nmiNmFk1/OiAGdhyh/TWqZz8ZUcxgV2OdlPbkWo4EvIs3WdfTVs6PoW3ioidoRbA413994tGmUoeM/V3NVrQzu8eVNYeWnWsx/49fmTlav3ximALHpunpnjfV57GHpinINJD+F4fyASv4TktslzJ7rnwQ4+lNx0L jenkins@buddy" > /tmp/jenkins-public-key
+        sudo install -o jenkins -g jenkins -m 0700 /tmp/jenkins-public-key ~jenkins/.ssh/authorized_keys
+
 - Start container automatically
 - Add host to Jenkins
 - Add host to scroom build
