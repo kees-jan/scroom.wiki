@@ -20,7 +20,7 @@ Scroom is still pretty much in development.
 * [[StaticInitializationOrderFiasco]]
 * [[DoubleCheckedLockingIsBroken]]
 * [[MyFavoriteConfigurations]]
-* [[CreatingABuildContainer]]
+* [[Creating a build container]]
 
 * [My Blog](http://dtbo.wordpress.com)
 
