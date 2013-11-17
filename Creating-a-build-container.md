@@ -1,13 +1,13 @@
-  DIST=raring
-  HOST=$DIST
-  ME=kees-jan
-  CONTAINER_ROOT=/disks/virt
-  cd $CONTAINER_ROOT
-  sudo mkdir $HOST
-  sudo cp /etc/lxc/lxc.conf $HOST/config
-  sudo /usr/lib/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$HOST -n $HOST -r $DIST -b $ME
-  sudo lxc-create -n $HOST -f $HOST/config
-  sudo lxc-start -n $HOST
+    DIST=raring
+    HOST=$DIST
+    ME=kees-jan
+    CONTAINER_ROOT=/disks/virt
+    cd $CONTAINER_ROOT
+    sudo mkdir $HOST
+    sudo cp /etc/lxc/lxc.conf $HOST/config
+    sudo /usr/lib/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$HOST -n $HOST -r $DIST -b $ME
+    sudo lxc-create -n $HOST -f $HOST/config
+    sudo lxc-start -n $HOST
 
 You will now be shown a login screen. Log in as $ME
 
