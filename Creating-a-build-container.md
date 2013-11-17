@@ -1,15 +1,15 @@
 * Create the container
 
         DIST=raring
-        HOST=$DIST
+        NAME=$DIST
         ME=kees-jan
         CONTAINER_ROOT=/disks/virt
         cd $CONTAINER_ROOT
-        sudo mkdir $HOST
-        sudo cp /etc/lxc/lxc.conf $HOST/config
-        sudo /usr/lib/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$HOST -n $HOST -r $DIST -b $ME
-        sudo lxc-create -n $HOST -f $HOST/config
-        sudo lxc-start -n $HOST
+        sudo mkdir $NAME
+        sudo cp /etc/lxc/lxc.conf $NAME/config
+        sudo /usr/lib/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$NAME -n $NAME -r $DIST -b $ME
+        sudo lxc-create -n $NAME -f $NAME/config
+        sudo lxc-start -n $NAME
 
 * You will now be shown a login screen. Log in as $ME
 
@@ -40,7 +40,10 @@
         sudo install -o jenkins -g jenkins -m 0700 /tmp/jenkins-public-key ~jenkins/.ssh/authorized_keys
 
     - Start container automatically. Back on the host:
+
             cd /etc/lxc/auto
-            sudo ln -s $CONTAINER_ROOT/$HOST/config $HOST.conf
-    - Add host to Jenkins
-    - Add host to scroom build
+            sudo ln -s $CONTAINER_ROOT/$NAME/config $NAME.conf
+
+    - Add $NAME to Jenkins
+    - Add $NAME to scroom build
+    - Add $NAME to cleanup-install
