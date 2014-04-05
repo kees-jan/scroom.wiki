@@ -29,10 +29,20 @@ When doing a release, please remember to
  * Add the new distribution to `package-helper.in`
  * Add the new distribution to the checklist, above.
 
-## Adding the key of the scroom ppa to apt
+## Adding the scroom ppa to apt
 
-As root:
+First:
 ```
+for a in amd64 i386 ; do sudo DIST=<new one> ARCH=$a pbuilder --login --save-after-login ; done
+```
+
+Then (twice):
+```
+. /etc/lsb-release
+cat <<EOF > /etc/apt/sources.list.d/scroom-ppa.list
+deb http://ppa.launchpad.net/kees-jan.dijkzeul/scroom/ubuntu $DISTRIB_CODENAME main 
+deb-src http://ppa.launchpad.net/kees-jan.dijkzeul/scroom/ubuntu $DISTRIB_CODENAME main 
+EOF
 apt-key add - <<EOF
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1.4.11 (GNU/Linux)
@@ -48,4 +58,6 @@ XuEtzIBu1rZtUYKyc8Ukfqs0DDqfPM/VrHiWxfTF
 =4+Hw
 -----END PGP PUBLIC KEY BLOCK-----
 EOF
+apt-get update
+exit
 ```
