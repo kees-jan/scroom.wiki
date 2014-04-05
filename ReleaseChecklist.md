@@ -61,3 +61,10 @@ EOF
 apt-get update
 exit
 ```
+
+## Additionally
+
+ * Don't forget to add the new distribution to the `reprepro` config, files `conf` and `incoming`
+ * Don't forget [[Creating a build container]] for Jenkins
+
+
