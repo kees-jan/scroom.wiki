@@ -14,3 +14,7 @@
   ```
   ./configure --disable-silent-rules
   ```
+* 3rd party plugin development
+  ```
+  ./configure --prefix=~/opt/scroom-snapshot
+  ```
