@@ -16,5 +16,5 @@
   ```
 * 3rd party plugin development
   ```
-  ./configure --prefix=~/opt/scroom-snapshot
+  ./configure --prefix=${HOME}/opt/scroom-snapshot
   ```
