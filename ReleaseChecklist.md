@@ -15,8 +15,8 @@ When doing a release, please remember to
 * Wait for the build to complete
   * Check that _all_ builds have succeeded
 * Upload to the [scroom ppa](https://launchpad.net/~kees-jan.dijkzeul/+archive/scroom)
-  * precise, saucy, trusty and utopic `.changes` file (don't forget to sign it)
-  * They are located in `build/precise`, `build/saucy`, `build/trusty` and `build/utopic` respectively
+  * precise, trusty and utopic `.changes` file (don't forget to sign it)
+  * They are located in `build/precise`, `build/trusty` and `build/utopic` respectively
 * Upload to the Mutracx repo
   * amd64 `.changes` file (includes source code) (don't forget to sign it) (find it in `build/pbuilder/mutracx-amd64/result`)
   * i386 `.changes` file (don't forget to sign it) (find it in `build/pbuilder/mutracx-i386/result`)
