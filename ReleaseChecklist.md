@@ -26,7 +26,7 @@ When doing a release, please remember to
  * Don't forget to add the new version to `~/.pbuilderrc`
  * `sudo ARCH=amd64 DIST=<new one> pbuilder --create`
  * `sudo ARCH=i386 DIST=<new one> pbuilder --create`
- * Add the new distribution to `package-helper.in`
+ * Add the new distribution to `package-helper.in` and possibly to `update-base-tgzs`
  * Add the new distribution to the checklist, above.
 
 ## Adding the scroom ppa to apt
