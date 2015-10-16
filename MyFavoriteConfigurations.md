@@ -22,3 +22,8 @@
   ```
   ./configure  LDFLAGS="-Wl,-z,defs"
   ```
+* ccache
+  ```
+  ./configure CC="ccache" gcc CXX="ccache g++" &&
+  make distcheck DISTCHECK_CONFIGURE_FLAGS='CC="ccache" gcc CXX="ccache g++"'
+  ```
