@@ -13,6 +13,7 @@
 
 * For vivid and later, replace the appropriate lines with
 
+        sudo cp /etc/lxc/default.conf $NAME/config
         sudo /usr/share/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$NAME -n $NAME -r $DIST -b $ME
         sudo lxc-start -F -n $NAME
 
