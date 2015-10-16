@@ -11,6 +11,11 @@
         sudo lxc-create -n $NAME -f $NAME/config
         sudo lxc-start -n $NAME
 
+* For vivid and later, replace the appropriate lines with
+
+        sudo /usr/share/lxc/templates/lxc-ubuntu -p $CONTAINER_ROOT/$NAME -n $NAME -r $DIST -b $ME
+        sudo lxc-start -F -n $NAME
+
 * You will now be shown a login screen. Log in as $ME
 
         sudo apt-get update
