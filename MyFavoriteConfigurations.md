@@ -24,6 +24,6 @@
   ```
 * ccache
   ```
-  ./configure CC="ccache" gcc CXX="ccache g++" &&
-  make distcheck DISTCHECK_CONFIGURE_FLAGS='CC="ccache" gcc CXX="ccache g++"'
+  ./configure CC="ccache gcc" CXX="ccache g++" &&
+  make distcheck DISTCHECK_CONFIGURE_FLAGS='CC="ccache gcc" CXX="ccache g++"'
   ```
