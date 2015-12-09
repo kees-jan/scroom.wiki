@@ -13,6 +13,7 @@ Scroom is still pretty much in development.
 
 * [Scroom @ github](http://github.com/kees-jan/scroom)
 * [Scroom @ LaunchPad](https://answers.launchpad.net/scroom)
+* [Doxygen documentation](https://kees-jan.github.io/scroom/)
 * [[ReleaseChecklist]]
 
 * [Debian version numbering](http://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version)
