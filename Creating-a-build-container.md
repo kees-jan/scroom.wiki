@@ -20,7 +20,7 @@
 * You will now be shown a login screen. Log in as $ME
 
         sudo apt-get update
-        sudo apt-get install openssh-server gnome-terminal software-properties-common emacs autoconf automake libtool libboost-test-dev language-pack-nl git xauth language-pack-en default-jre
+        sudo apt-get install openssh-server gnome-terminal software-properties-common emacs autoconf automake libtool libboost-test-dev language-pack-nl git xauth language-pack-en default-jre ccache
         sudo add-apt-repository ppa:kees-jan.dijkzeul/scroom
         sudo emacs /etc/apt/sources.list.d/kees-jan_dijkzeul-scroom-raring.list # add src packages
         sudo apt-get update
