@@ -18,6 +18,10 @@
   ```
   ./configure --prefix=${HOME}/opt/scroom-snapshot
   ```
+  and
+  ```
+  ./configure CPPFLAGS=-I${HOME}/opt/scroom-snapshot/include/ LDFLAGS=-L${HOME}/opt/scroom-snapshot/lib
+  ```
 * Debian package build
   ```
   ./configure  LDFLAGS="-Wl,-z,defs"
