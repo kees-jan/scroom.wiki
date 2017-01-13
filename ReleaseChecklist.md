@@ -35,6 +35,7 @@ for a in amd64 i386 ; do sudo DIST=<new one> ARCH=$a pbuilder --login --save-aft
 
 Then (twice):
 ```
+apt-get install -y gnupg < /dev/null
 . /etc/lsb-release
 cat <<EOF > /etc/apt/sources.list.d/scroom-ppa.list
 deb http://ppa.launchpad.net/kees-jan.dijkzeul/scroom/ubuntu $DISTRIB_CODENAME main 
