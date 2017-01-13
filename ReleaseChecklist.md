@@ -15,11 +15,8 @@ When doing a release, please remember to
 * Wait for the build to complete
   * Check that _all_ builds have succeeded
 * Upload to the [scroom ppa](https://launchpad.net/~kees-jan.dijkzeul/+archive/scroom)
-  * precise, trusty, vivid, wily, xenial and yakkety `.changes` file (don't forget to sign it)
-  * They are located in `build/precise`, `build/trusty`, `build/vivid`, `build/wily`, `build/xenial` and `build/yakkety` respectively
-* Upload to the Mutracx repo
-  * amd64 `.changes` file (includes source code) (don't forget to sign it) (find it in `build/pbuilder/mutracx-amd64/result`)
-  * i386 `.changes` file (don't forget to sign it) (find it in `build/pbuilder/mutracx-i386/result`)
+  * precise, trusty, xenial, yakkety and zesty `.changes` file (don't forget to sign it)
+  * They are located in `build/precise`, `build/trusty`, `build/xenial`, `build/yakkety` and `build/zesty` respectively
 
 # Adding a new Ubuntu version to the build system 
 
