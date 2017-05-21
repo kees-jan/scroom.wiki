@@ -56,7 +56,6 @@ XuEtzIBu1rZtUYKyc8Ukfqs0DDqfPM/VrHiWxfTF
 =4+Hw
 -----END PGP PUBLIC KEY BLOCK-----
 EOF
-apt-get update
 exit 0
 ```
 
