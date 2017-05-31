@@ -1,1 +1,1 @@
- * [static initialization order fiasco](http://www.parashift.com/c++-faq-lite/ctors.html#faq-10.14)
+ * [static initialization order fiasco](https://isocpp.org/wiki/faq/ctors#static-init-order)
