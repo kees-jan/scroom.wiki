@@ -15,8 +15,8 @@ When doing a release, please remember to
 * Wait for the build to complete
   * Check that _all_ builds have succeeded
 * Upload to the [scroom ppa](https://launchpad.net/~kees-jan.dijkzeul/+archive/scroom)
-  * trusty, xenial, zesty, artful and bionic `.changes` file (don't forget to sign it)
-  * They are located in `build/trusty`, `build/xenial`, `build/zesty`, `build/artful` and `build/bionic` respectively
+  * trusty, xenial, artful and bionic `.changes` file (don't forget to sign it)
+  * They are located in `build/trusty`, `build/xenial`, `build/artful` and `build/bionic` respectively
 
 # Adding a new Ubuntu version to the build system 
 
