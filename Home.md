@@ -25,8 +25,6 @@ Scroom is still pretty much in development.
 * [[MyFavoriteConfigurations]]
 * [[Creating a build container]]
 
-* [My Blog](http://dtbo.wordpress.com)
-
 ### Debian packaging
 
 * [Basics of the Debian package management system](http://www.debian.org/doc/FAQ/ch-pkg_basics.en.html)
