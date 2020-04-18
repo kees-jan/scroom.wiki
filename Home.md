@@ -30,3 +30,7 @@ Scroom is still pretty much in development.
 * [Basics of the Debian package management system](http://www.debian.org/doc/FAQ/ch-pkg_basics.en.html)
 * [The New Maintainers Guide](http://www.debian.org/doc/manuals/maint-guide/index.en.html)
 * [How to package for debian](http://wiki.debian.org/HowToPackageForDebian)
+
+### Design
+
+![project dependencies in Scroom](libraries-generated.png)
