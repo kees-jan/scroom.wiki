@@ -37,9 +37,9 @@ package gui
 
 plugins --> includes
 libs --> includes
-plugins --> boost_test_helper
 libs --> boost_test_helper
 gui --> util
+gui --> includes
 
 
 @enduml
