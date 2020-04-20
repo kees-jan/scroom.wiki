@@ -31,6 +31,18 @@ Scroom is still pretty much in development.
 * [The New Maintainers Guide](http://www.debian.org/doc/manuals/maint-guide/index.en.html)
 * [How to package for debian](http://wiki.debian.org/HowToPackageForDebian)
 
+### Branches
+
+| Name | Description |
+|------|-------------|
+| `master` | Current release + bugfixes (if any) |
+| `next` | Next release, release candidates |
+| `pu` | "Proposed updates" - Collection of anything that might one day go into next |
+| Anything else | a topic branch |
+
+Tips:
+* Do not create a new branch of `pu` or a topic branch. They might get rebased, invalidating your history. Use `next` (for new features) or `master` (for bugs) instead.
+
 ### Design
 
 ![project dependencies in Scroom](libraries-generated.png)
