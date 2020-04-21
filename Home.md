@@ -11,8 +11,7 @@ Scroom is still pretty much in development.
 
 ## Links 
 
-* [Scroom @ github](http://github.com/kees-jan/scroom)
-* [Scroom @ LaunchPad](https://answers.launchpad.net/scroom)
+* [Scroom PPA](https://launchpad.net/~kees-jan.dijkzeul/+archive/ubuntu/scroom)
 * [Doxygen documentation](https://kees-jan.github.io/scroom/)
 * [[ReleaseChecklist]]
 
