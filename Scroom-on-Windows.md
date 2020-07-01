@@ -39,7 +39,7 @@ Make sure you have set up your Windows development environment as described abov
 * Invoke make install-win-portable
 
 
-The folder C:/Users/User/Desktop/scroombuild should now contain the Scroom executable and all libraries it requires. Simply run scroom.exe and everything should work. The application is fully portable so you should be able to copy the folder to any other Windows machine and run Scroom there.
-If you encounter anything that works on Linux but not on Windows, please let me (Linus) know.
+The folder `C:/Users/User/Desktop/scroombuild` should now contain the Scroom executable and all libraries it requires. Simply run `scroom.exe` and everything should work. The application is fully portable so you should be able to copy the folder to any other Windows machine and run Scroom there.
+
 
 
