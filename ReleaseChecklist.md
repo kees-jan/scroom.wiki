@@ -21,8 +21,7 @@ When doing a release, please remember to
 # Adding a new Ubuntu version to the build system 
 
  * Don't forget to add the new version to `~/.pbuilderrc`
- * `sudo ARCH=amd64 DIST=<new one> pbuilder --create`
- * `sudo ARCH=i386 DIST=<new one> pbuilder --create`
+ * `sudo DIST=<new one> pbuilder --create`
  * Add the new distribution to `package-helper.in` and possibly to `update-base-tgzs`
  * Add the new distribution to the checklist, above.
 
@@ -30,10 +29,10 @@ When doing a release, please remember to
 
 First:
 ```
-for a in amd64 i386 ; do sudo DIST=<new one> ARCH=$a pbuilder --login --save-after-login ; done
+sudo DIST=<new one> pbuilder --login --save-after-login
 ```
 
-Then (twice):
+Then:
 ```
 apt-get install -y gnupg < /dev/null
 . /etc/lsb-release
