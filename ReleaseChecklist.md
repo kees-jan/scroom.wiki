@@ -15,8 +15,8 @@ When doing a release, please remember to
 * Wait for the build to complete
   * Check that _all_ builds have succeeded
 * Upload to the [scroom ppa](https://launchpad.net/~kees-jan.dijkzeul/+archive/scroom)
-  * focal, eoan and bionic `.changes` file (don't forget to sign it)
-  * They are located in `build/focal`, `build/eoan` and `build/bionic` respectively
+  * groovy, focal and bionic `.changes` file (don't forget to sign it)
+  * They are located in `build/groovy`, `build/focal`, and `build/bionic` respectively
 
 # Adding a new Ubuntu version to the build system 
 
