@@ -5,8 +5,10 @@ The Windows version of scroom would not have been possible without the help of "
 # Prebuilt binaries
 
 * **People working for Canon Production Printing**
+  * [Stable versions](https://github.com/SCROOM-plugin-cpp/SCROOM-plugin-cpp/releases)
   * [Latest development snapshots](https://fuzzy.mandryn.eu/~project/scroom/travis/scroom-cpp/builds/next/)
 * **Everyone else**
+  * [Stable versions](https://fuzzy.mandryn.eu/~project/scroom/travis/scroom/builds/master/)
   * [Latest development snapshots](https://fuzzy.mandryn.eu/~project/scroom/travis/scroom/builds/next/)
 
 # Setting up a windows VM
