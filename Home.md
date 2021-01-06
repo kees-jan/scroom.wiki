@@ -1,5 +1,5 @@
 Master: [![Build Status](https://travis-ci.org/kees-jan/scroom.svg?branch=master)](https://travis-ci.org/kees-jan/scroom) Next: [![Build Status](https://travis-ci.org/kees-jan/scroom.svg?branch=next)](https://travis-ci.org/kees-jan/scroom) Proposed updates: [![Build Status](https://travis-ci.org/kees-jan/scroom.svg?branch=pu)](https://travis-ci.org/kees-jan/scroom)
-Experimental CMake build: ![CMake](https://github.com/kees-jan/scroom/workflows/CMake/badge.svg?branch=thuis)
+CMake build: ![CMake](https://github.com/kees-jan/scroom/workflows/CMake/badge.svg?branch=thuis)
 
 # Welcome to the Scroom wiki
 
