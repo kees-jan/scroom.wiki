@@ -23,7 +23,6 @@ Scroom is still pretty much in development.
 
 * [[StaticInitializationOrderFiasco]]
 * [[DoubleCheckedLockingIsBroken]]
-* [[MyFavoriteConfigurations]]
 * [[Creating a build container]]
 
 ### Debian packaging
