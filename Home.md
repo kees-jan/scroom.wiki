@@ -14,6 +14,7 @@ Scroom is still pretty much in development.
 * [Scroom PPA](https://launchpad.net/~kees-jan.dijkzeul/+archive/ubuntu/scroom)
 * [Doxygen documentation](https://kees-jan.github.io/scroom/)
 * [[ReleaseChecklist]]
+* [[Scroom in CLion]]
 * [[Scroom on Windows]]
 
 * [Debian version numbering](http://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version)
