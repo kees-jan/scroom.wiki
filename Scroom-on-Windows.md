@@ -30,22 +30,18 @@ In order to keep the building somewhat simple, we will be using the MSYS platfor
   # Next, install all required packages. This list may be updated in the future
   pacman -S  doxygen git make mingw-w64-x86_64-boost mingw-w64-x86_64-cmake mingw-w64-x86_64-dlfcn mingw-w64-x86_64-gcc mingw-w64-x86_64-glade mingw-w64-x86_64-gtest mingw-w64-x86_64-gtk-update-icon-cache mingw-w64-x86_64-gtk3 mingw-w64-x86_64-libglade mingw-w64-x86_64-python mingw-w64-x86_64-python-pip mingw-w64-x86_64-toolchain pkg-config zip mingw-w64-x86_64-ninja
   ```
-* Now open a MinGW64 shell from the start menu, and install the Conan package manager by typing `pip install conan`
+* Now open a MinGW64 shell from the start menu, and install the Conan package manager and cmake-format by typing `pip install conan cmake-format`
 
-# Building Scroom on windows
+# CLion on Windows
 
-Make sure you have set up your Windows development environment as described above
+You can do MinGW development with CLion, but there are a few gotchas, mostly having to do with the integration of the Conan package manager. For minimum hassle, Conan has to be installed in MinGW (we just did that, above), and has to use the MingGW python version. That last step is automatic when building from the MinGW command line, but from within CLion, you have to make sure that **your path doesn't contain any version of python**. 
 
-* Switch to the branch that you want to build
-* Create a folder somewhere into which you want Scroom to be built, e.g. C:/Users/User/Desktop/scroombuild
-* Open a MinGW prompt (`C:\msys64\mingw64.exe`)
-* Change to the directory where the Scroom repository is located
-* Invoke `autoreconf -i`
-* Invoke `./configure --prefix=C:/Users/User/Desktop/scroombuild`. If you are using a different folder, change the prefix accordingly. **Important**: Make sure to use **forward** slashes in the path
-* Invoke make install-win-portable
-
-
-The folder `C:/Users/User/Desktop/scroombuild` should now contain the Scroom executable and all libraries it requires. Simply run `scroom.exe` and everything should work. The application is fully portable so you should be able to copy the folder to any other Windows machine and run Scroom there.
-
-
-
+With that out of the way
+* Define a toolchain (in File->Settings->Build, Execution, Deployment->Toolchain)
+  * Environment: C:\msys64\mingw64
+  * cmake: C:\msys64\mingw64\bin\cmake.exe
+  * The rest should be autodetected
+* Define a new profile (in File->Settings->Build, Execution, Deployment->CMake)
+  * Use the toolchain you just defined
+  * In CMake options put `-GNinja`
+* Be sure to also check out [[Scroom in CLion]] for further tips and gotchas. Do make sure to use the `ENVIRONMENT.cmd` for your environment variables, not `ENVIRONMENT`
