@@ -13,6 +13,8 @@ Pass these with `-D` to `cmake` at any time (and/or use the `ccmake` tool to cha
 
 | Name | Description |
 |------|-------------|
+|CMAKE_INSTALL_PREFIX | Install somewhere else |
+|CMAKE_EXPORT_COMPILE_COMMANDS=ON | Generate a compilation database (useful for clang-tidy or SourceTrail) |
 
 # Environment variables
 
