@@ -16,6 +16,7 @@ Scroom is still pretty much in development.
 * [[ReleaseChecklist]]
 * [[Scroom in CLion]]
 * [[Scroom on Windows]]
+* [[Scroom in WSL]]
 * [[Useful CMake flags]]
 
 * [Debian version numbering](http://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version)
