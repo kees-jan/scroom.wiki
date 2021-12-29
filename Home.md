@@ -44,7 +44,3 @@ Scroom is still pretty much in development.
 
 Tips:
 * Do not create a new branch of `pu` or a topic branch. They might get rebased, invalidating your history. Use `next` (for new features) or `master` (for bugs) instead.
-
-### Design
-
-![project dependencies in Scroom](libraries-generated.png)
